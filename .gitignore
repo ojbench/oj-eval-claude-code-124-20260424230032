@@ -1,0 +1,10 @@
+CMakeFiles/
+CMakeCache.txt
+*.o
+code
+*.out
+*.exe
+*.swp
+*.swo
+*~
+.DS_Store
